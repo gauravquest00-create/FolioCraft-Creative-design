@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 960" fill="none">
+  <rect width="800" height="960" fill="#E8E5DC"/>
+  <rect x="48" y="48" width="704" height="864" stroke="#111111" stroke-width="1.5"/>
+  <line x1="48" y1="680" x2="752" y2="680" stroke="#111111" stroke-width="1"/>
+  <line x1="400" y1="48" x2="400" y2="680" stroke="#111111" stroke-width="1" stroke-dasharray="4 6"/>
+  <circle cx="400" cy="310" r="128" fill="#111111"/>
+  <path d="M180 680C180 554 278 468 400 468C522 468 620 554 620 680" fill="#111111"/>
+  <rect x="556" y="96" width="144" height="144" fill="#D9381E"/>
+  <circle cx="628" cy="168" r="36" fill="#F4F3EF"/>
+  <text x="84" y="756" font-family="monospace" font-size="20" fill="#55524C" letter-spacing="3">PORTRAIT — 01 / STUDIO EDITION</text>
+  <text x="84" y="808" font-family="sans-serif" font-weight="700" font-size="38" fill="#111111" letter-spacing="-1">AARAV MEHTA</text>
+  <text x="84" y="852" font-family="monospace" font-size="18" fill="#D9381E" letter-spacing="2">REPLACE WITH YOUR PHOTO IN /PUBLIC/IMAGES</text>
+</svg>

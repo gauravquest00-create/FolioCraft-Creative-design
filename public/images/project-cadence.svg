@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" fill="none">
+  <rect width="1200" height="760" fill="#141413"/>
+  <rect x="44" y="44" width="1112" height="672" stroke="#2A2926" stroke-width="1.5"/>
+  <text x="92" y="128" font-family="monospace" font-size="18" fill="#E84A2F" letter-spacing="3">CADENCE OPS — DEPLOYMENT ORCHESTRATOR</text>
+  <rect x="92" y="176" width="1016" height="96" fill="#1E1D1B" stroke="#2A2926"/>
+  <rect x="92" y="296" width="1016" height="96" fill="#1E1D1B" stroke="#2A2926"/>
+  <rect x="92" y="416" width="1016" height="96" fill="#1E1D1B" stroke="#2A2926"/>
+  <rect x="92" y="536" width="1016" height="96" fill="#F4F3EF"/>
+  <circle cx="144" cy="224" r="10" fill="#22C55E"/>
+  <circle cx="144" cy="344" r="10" fill="#22C55E"/>
+  <circle cx="144" cy="464" r="10" fill="#E84A2F"/>
+  <circle cx="144" cy="584" r="10" fill="#111111"/>
+  <text x="184" y="232" font-family="monospace" font-size="22" fill="#F4F3EF">BUILD PIPELINE / EDGE-US-EAST</text>
+  <text x="184" y="352" font-family="monospace" font-size="22" fill="#F4F3EF">CANARY VERIFICATION / 100% HEALTHY</text>
+  <text x="184" y="472" font-family="monospace" font-size="22" fill="#F4F3EF">ROLLBACK SNAPSHOT / READY IN 400MS</text>
+  <text x="184" y="592" font-family="monospace" font-size="22" fill="#111111">PRODUCTION RELEASE v4.8.2 — LIVE</text>
+</svg>

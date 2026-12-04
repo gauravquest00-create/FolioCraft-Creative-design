@@ -1,0 +1,63 @@
+/* Swiss-editorial typographic system with safe descender clearance (g, y, p, q, j) */
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: var(--font-display);
+  color: var(--color-ink);
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: -0.028em;
+  overflow: visible;
+}
+
+h1 {
+  font-size: var(--text-3xl);
+  padding-bottom: 0.06em;
+}
+
+h2 {
+  font-size: var(--text-2xl);
+  padding-bottom: 0.05em;
+}
+
+h3 {
+  font-size: var(--text-xl);
+  line-height: 1.26;
+  letter-spacing: -0.02em;
+  padding-bottom: 0.04em;
+}
+
+p {
+  color: var(--color-muted);
+  max-width: 64ch;
+  line-height: 1.68;
+}
+
+.mono-label {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  line-height: 1.5;
+}
+
+.mono-value {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  color: var(--color-ink);
+  line-height: 1.5;
+}
+
+.lead-copy {
+  font-size: var(--text-lg);
+  line-height: 1.6;
+  color: var(--color-ink);
+}
+
+.accent-text {
+  color: var(--color-accent);
+}

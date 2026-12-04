@@ -1,0 +1,68 @@
+/* Design tokens for FolioCraft — Creative Edition
+ * Swiss-editorial color system, refined fluid typography, spacing, and 97% wide layout grid.
+ */
+
+:root {
+  /* Light Theme (Default) */
+  --color-bg: #F4F3EF;
+  --color-surface: #ECEAE2;
+  --color-surface-elevated: #FAF9F6;
+  --color-ink: #111111;
+  --color-muted: #55524C;
+  --color-border: #DDDAD2;
+  --color-accent: #D9381E;
+  --color-accent-ink: #F4F3EF;
+  --color-status-ok: #1F7A4C;
+  --color-status-warn: #B45309;
+  --color-status-error: #B91C1C;
+
+  /* Fonts (injected by next/font/google on <html>) */
+  --font-display: var(--font-syne), 'Syne', sans-serif;
+  --font-body: var(--font-jakarta), 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: var(--font-jetbrains), 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Refined Fluid Type Scale (compact & balanced across laptop/desktop) */
+  --text-xs: 0.72rem;
+  --text-sm: 0.84rem;
+  --text-base: clamp(0.9rem, 0.88rem + 0.12vw, 0.975rem);
+  --text-lg: clamp(1rem, 0.96rem + 0.25vw, 1.15rem);
+  --text-xl: clamp(1.18rem, 1.08rem + 0.45vw, 1.45rem);
+  --text-2xl: clamp(1.5rem, 1.25rem + 1.1vw, 2.15rem);
+  --text-3xl: clamp(1.9rem, 1.5rem + 1.8vw, 3rem);
+  --text-hero: clamp(2.4rem, 1.6rem + 3.8vw, 4.75rem);
+
+  /* Layout & Spacing (97% full-width Swiss editorial grid) */
+  --container-max: 97%;
+  --container-pad: clamp(0.75rem, 1.5vw, 1.5rem);
+  --nav-height: 68px;
+  --section-space: clamp(3.25rem, 6vw, 5.75rem);
+  --radius-none: 0px;
+  --radius-xs: 2px;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-base: 320ms;
+  --duration-reveal: 680ms;
+
+  /* Layers */
+  --z-base: 1;
+  --z-nav: 40;
+  --z-drawer: 50;
+  --z-progress: 60;
+  --z-toast: 70;
+}
+
+[data-theme='dark'] {
+  --color-bg: #111111;
+  --color-surface: #181816;
+  --color-surface-elevated: #1E1D1A;
+  --color-ink: #F4F3EF;
+  --color-muted: #A19E97;
+  --color-border: #2A2926;
+  --color-accent: #E84A2F;
+  --color-accent-ink: #F4F3EF;
+  --color-status-ok: #34D399;
+  --color-status-warn: #FBBF24;
+  --color-status-error: #F87171;
+}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" fill="none">
+  <rect width="1200" height="760" fill="#1C1B19"/>
+  <rect x="44" y="44" width="1112" height="672" stroke="#33312C" stroke-width="1.5"/>
+  <rect x="96" y="104" width="310" height="552" fill="#252420" stroke="#33312C"/>
+  <rect x="444" y="104" width="310" height="552" fill="#F4F3EF"/>
+  <rect x="792" y="104" width="310" height="552" fill="#E84A2F"/>
+  <text x="132" y="176" font-family="monospace" font-size="16" fill="#A19E97">NODE 01</text>
+  <text x="132" y="616" font-family="sans-serif" font-weight="800" font-size="36" fill="#F4F3EF">DOCS</text>
+  <text x="480" y="176" font-family="monospace" font-size="16" fill="#55524C">NODE 02</text>
+  <text x="480" y="616" font-family="sans-serif" font-weight="800" font-size="36" fill="#111111">API</text>
+  <text x="828" y="176" font-family="monospace" font-size="16" fill="#F4F3EF">NODE 03</text>
+  <text x="828" y="616" font-family="sans-serif" font-weight="800" font-size="36" fill="#F4F3EF">CLI</text>
+</svg>

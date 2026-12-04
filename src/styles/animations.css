@@ -1,0 +1,74 @@
+/* Swiss-editorial scroll reveal choreography & reduced-motion fallbacks */
+
+.reveal {
+  opacity: 0;
+  transition-property: opacity, transform;
+  transition-duration: var(--reveal-duration, 720ms);
+  transition-timing-function: var(--ease-editorial);
+  transition-delay: var(--reveal-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+.reveal--up {
+  transform: translate3d(0, 28px, 0);
+}
+
+.reveal--left {
+  transform: translate3d(-32px, 0, 0);
+}
+
+.reveal--right {
+  transform: translate3d(32px, 0, 0);
+}
+
+.reveal--scale {
+  transform: translate3d(0, 18px, 0) scale(0.95);
+}
+
+.reveal--clip {
+  transform: translate3d(0, 24px, 0) scale(0.985);
+}
+
+.reveal--line {
+  opacity: 1;
+  transform: scaleX(0);
+  transform-origin: left center;
+}
+
+.reveal.reveal--visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+.reveal--line.reveal--visible {
+  transform: scaleX(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal,
+  .reveal--up,
+  .reveal--left,
+  .reveal--right,
+  .reveal--scale,
+  .reveal--clip,
+  .reveal--line,
+  .reveal.reveal--visible {
+    opacity: 1;
+    transform: none;
+    transition: none;
+    will-change: auto;
+  }
+
+  .project-card__image,
+  .btn svg,
+  .project-card__footer svg,
+  .mobile-drawer,
+  .mobile-drawer-backdrop,
+  .demo-toast {
+    transition: none;
+  }
+}

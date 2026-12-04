@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" fill="none">
+  <rect width="1200" height="760" fill="#ECE9E0"/>
+  <rect x="44" y="44" width="1112" height="672" stroke="#111111" stroke-width="1.5"/>
+  <line x1="44" y1="136" x2="1156" y2="136" stroke="#111111" stroke-width="1"/>
+  <text x="84" y="98" font-family="monospace" font-size="18" fill="#111111" letter-spacing="3">KINETIK LEDGER — REALTIME TELEMETRY ENGINE</text>
+  <rect x="84" y="186" width="1032" height="280" fill="#111111"/>
+  <polyline points="124,412 248,354 368,376 492,262 616,294 740,218 864,254 988,198 1076,226" stroke="#E84A2F" stroke-width="4" fill="none"/>
+  <polyline points="124,432 248,402 368,410 492,358 616,368 740,322 864,336 988,296 1076,312" stroke="#F4F3EF" stroke-width="2" stroke-dasharray="6 6" fill="none"/>
+  <rect x="84" y="502" width="320" height="168" fill="#F4F3EF" stroke="#111111"/>
+  <text x="116" y="558" font-family="monospace" font-size="16" fill="#55524C">THROUGHPUT</text>
+  <text x="116" y="622" font-family="sans-serif" font-weight="800" font-size="48" fill="#111111">142K/s</text>
+  <rect x="440" y="502" width="320" height="168" fill="#F4F3EF" stroke="#111111"/>
+  <text x="472" y="558" font-family="monospace" font-size="16" fill="#55524C">P99 LATENCY</text>
+  <text x="472" y="622" font-family="sans-serif" font-weight="800" font-size="48" fill="#D9381E">18ms</text>
+  <rect x="796" y="502" width="320" height="168" fill="#D9381E"/>
+  <text x="828" y="558" font-family="monospace" font-size="16" fill="#F4F3EF">UPTIME SLA</text>
+  <text x="828" y="622" font-family="sans-serif" font-weight="800" font-size="48" fill="#F4F3EF">99.99%</text>
+</svg>

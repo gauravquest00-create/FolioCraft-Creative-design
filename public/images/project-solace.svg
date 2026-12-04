@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" fill="none">
+  <rect width="1200" height="760" fill="#E5E2D9"/>
+  <rect x="44" y="44" width="1112" height="672" stroke="#111111" stroke-width="1.5"/>
+  <circle cx="420" cy="380" r="220" stroke="#111111" stroke-width="1.5"/>
+  <circle cx="420" cy="380" r="146" fill="#111111"/>
+  <circle cx="420" cy="380" r="68" fill="#D9381E"/>
+  <line x1="680" y1="210" x2="1080" y2="210" stroke="#111111" stroke-width="1.5"/>
+  <text x="680" y="182" font-family="monospace" font-size="18" fill="#55524C" letter-spacing="3">SOLACE AUDIO LAB</text>
+  <text x="680" y="300" font-family="sans-serif" font-weight="800" font-size="56" fill="#111111" letter-spacing="-1">SPATIAL</text>
+  <text x="680" y="368" font-family="sans-serif" font-weight="800" font-size="56" fill="#111111" letter-spacing="-1">WEB SYNTH</text>
+  <text x="680" y="444" font-family="monospace" font-size="18" fill="#55524C">WEB AUDIO API · 60FPS CANVAS</text>
+  <rect x="680" y="510" width="380" height="60" stroke="#111111" stroke-width="1.5"/>
+  <rect x="680" y="510" width="240" height="60" fill="#D9381E"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" fill="none">
+  <rect width="1200" height="760" fill="#F4F3EF"/>
+  <rect x="44" y="44" width="1112" height="672" stroke="#111111" stroke-width="1.5"/>
+  <line x1="600" y1="44" x2="600" y2="716" stroke="#111111" stroke-width="1"/>
+  <text x="88" y="132" font-family="monospace" font-size="17" fill="#D9381E" letter-spacing="3">ISSUE 04 / EDITORIAL COMMERCE</text>
+  <text x="88" y="236" font-family="sans-serif" font-weight="800" font-size="72" fill="#111111" letter-spacing="-2">VERVE</text>
+  <text x="88" y="314" font-family="sans-serif" font-weight="800" font-size="72" fill="#111111" letter-spacing="-2">ATELIER</text>
+  <rect x="88" y="370" width="380" height="2" fill="#111111"/>
+  <text x="88" y="426" font-family="monospace" font-size="18" fill="#55524C">HEADLESS STOREFRONT ARCHITECTURE</text>
+  <rect x="88" y="530" width="220" height="64" fill="#111111"/>
+  <text x="128" y="570" font-family="monospace" font-size="18" fill="#F4F3EF" letter-spacing="2">EXPLORE →</text>
+  <rect x="664" y="108" width="428" height="544" fill="#111111"/>
+  <circle cx="878" cy="340" r="132" fill="#D9381E"/>
+  <rect x="730" y="510" width="296" height="84" stroke="#F4F3EF" stroke-width="1.5"/>
+  <text x="766" y="560" font-family="monospace" font-size="18" fill="#F4F3EF" letter-spacing="2">CONVERSION +38%</text>
+</svg>

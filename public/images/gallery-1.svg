@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <rect width="1200" height="720" fill="#ECEAE2"/>
+  <rect x="48" y="48" width="1104" height="624" stroke="#111111" stroke-width="1.5"/>
+  <line x1="48" y1="148" x2="1152" y2="148" stroke="#111111"/>
+  <text x="88" y="108" font-family="monospace" font-size="18" fill="#111111" letter-spacing="3">SYSTEM ARCHITECTURE / INTERFACE DETAIL 01</text>
+  <rect x="88" y="196" width="480" height="428" fill="#111111"/>
+  <rect x="608" y="196" width="504" height="200" fill="#F4F3EF" stroke="#111111"/>
+  <rect x="608" y="424" width="504" height="200" fill="#D9381E"/>
+  <text x="128" y="274" font-family="sans-serif" font-weight="700" font-size="34" fill="#F4F3EF">GRID DISCIPLINE</text>
+  <text x="648" y="308" font-family="monospace" font-size="20" fill="#111111">12-COLUMN EDITORIAL SPEC</text>
+  <text x="648" y="536" font-family="monospace" font-size="20" fill="#F4F3EF">ACCENT HIERARCHY / #D9381E</text>
+</svg>

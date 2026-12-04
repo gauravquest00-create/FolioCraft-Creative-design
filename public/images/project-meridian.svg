@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" fill="none">
+  <rect width="1200" height="760" fill="#171715"/>
+  <rect x="44" y="44" width="1112" height="672" stroke="#2E2D29" stroke-width="1.5"/>
+  <line x1="44" y1="128" x2="1156" y2="128" stroke="#2E2D29" stroke-width="1"/>
+  <circle cx="84" cy="86" r="7" fill="#E84A2F"/>
+  <circle cx="110" cy="86" r="7" fill="#55524C"/>
+  <circle cx="136" cy="86" r="7" fill="#55524C"/>
+  <text x="180" y="92" font-family="monospace" font-size="16" fill="#A19E97" letter-spacing="2">MERIDIAN STUDIO / DESIGN SYSTEM WORKSPACE</text>
+  <rect x="96" y="184" width="460" height="464" fill="#201F1C" stroke="#2E2D29"/>
+  <rect x="132" y="224" width="160" height="12" fill="#E84A2F"/>
+  <rect x="132" y="260" width="360" height="36" fill="#F4F3EF"/>
+  <rect x="132" y="314" width="280" height="24" fill="#A19E97" opacity="0.5"/>
+  <rect x="132" y="380" width="388" height="1" fill="#2E2D29"/>
+  <rect x="132" y="416" width="176" height="184" fill="#171715" stroke="#2E2D29"/>
+  <rect x="332" y="416" width="188" height="184" fill="#E84A2F"/>
+  <rect x="596" y="184" width="508" height="214" fill="#F4F3EF"/>
+  <text x="636" y="256" font-family="sans-serif" font-weight="800" font-size="44" fill="#111111" letter-spacing="-1">01. TOKENS</text>
+  <text x="636" y="306" font-family="monospace" font-size="18" fill="#55524C">48 COMPONENTS · WCAG AAA · ZERO RUNTIME</text>
+  <rect x="596" y="426" width="240" height="222" fill="#201F1C" stroke="#2E2D29"/>
+  <rect x="864" y="426" width="240" height="222" fill="#201F1C" stroke="#2E2D29"/>
+  <circle cx="716" cy="537" r="56" stroke="#F4F3EF" stroke-width="2"/>
+  <path d="M924 584L984 490L1044 584H924Z" stroke="#E84A2F" stroke-width="2"/>
+</svg>

@@ -1,0 +1,102 @@
+/* Responsive layout rules across tablet and mobile viewports */
+
+@media (max-width: 1024px) {
+  .hero__grid,
+  .about-preview,
+  .contact-cta,
+  .contact-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .featured-grid__item--wide,
+  .featured-grid__item--narrow {
+    grid-column: span 12;
+  }
+
+  .featured-grid__item--offset {
+    margin-top: 0;
+  }
+
+  .testimonials-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .case-hero-meta {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 820px) {
+  .navbar__links,
+  .navbar__availability {
+    display: none;
+  }
+
+  .navbar__menu-btn {
+    display: inline-flex;
+  }
+
+  .section-heading {
+    grid-template-columns: 1fr;
+    align-items: start;
+  }
+
+  .skills-row {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .services-grid,
+  .projects-grid,
+  .testimonials-grid,
+  .case-split,
+  .project-gallery,
+  .credentials-grid,
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .case-nav {
+    grid-template-columns: 1fr;
+  }
+
+  .case-nav__link--next {
+    text-align: left;
+    border-left: 0;
+    border-top: 1px solid var(--color-border);
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar__edition {
+    display: none;
+  }
+
+  .metrics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero__meta-row {
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+
+  .hero__meta-row span:last-child {
+    text-align: left;
+  }
+
+  .demo-toast {
+    left: 1rem;
+    right: 1rem;
+    bottom: 1rem;
+    justify-content: center;
+  }
+}
